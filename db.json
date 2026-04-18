@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "fullName": "boobathi",
+      "email": "boobathiraj21@gmail.com",
+      "password": "MTIzNDU2Nzg=",
+      "createdAt": "2026-04-04T08:29:20.551Z",
+      "id": "iVUvMYyAF8Y"
+    },
+    {
+      "fullName": "Ashwin",
+      "email": "ashwinaakash@gmail.com",
+      "password": "MTIzNDU2Nzg=",
+      "createdAt": "2026-04-06T07:06:43.515Z",
+      "id": "LXDP13zrUR8"
+    },
+    {
+      "fullName": "jeeva",
+      "email": "jeevabscit@gmail.com",
+      "password": "MTIzNDU2Nzg=",
+      "createdAt": "2026-04-06T07:12:42.841Z",
+      "id": "g-4kPqVP7Z4"
+    },
+    {
+      "fullName": "Aakash",
+      "email": "aakash@gmail.com",
+      "password": "MTIzNDU2Nzg=",
+      "createdAt": "2026-04-06T08:15:14.101Z",
+      "id": "OQPSE5syQCs"
+    },
+    {
+      "fullName": "Anees",
+      "email": "aneesh@gmail.com",
+      "password": "MTIzNDU2Nzg=",
+      "createdAt": "2026-04-13T07:41:45.578Z",
+      "id": "thP5QkORPt8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
